@@ -46,7 +46,7 @@ struct CatalogApp: Codable, Identifiable {
   guard !selectedID.isEmpty, let file=ipa else { status="Выберите iPhone и IPA."; return }
   let a=NSAlert(); a.messageText="Установить приложение?"
   a.informativeText="IPA будет передан Apple devicectl. Установка возможна только для совместимого и корректно подписанного пакета. Защита Apple не обходится."
-  a.alertStyle=.warning; a.addButton(withTitle:"Установить"); a.addButton(withTitle:"Отмена")
+  a.alertStyle = .warning; a.addButton(withTitle:"Установить"); a.addButton(withTitle:"Отмена")
   guard a.runModal() == .alertFirstButtonReturn else { return }
   Task {
    busy=true; defer { busy=false }
