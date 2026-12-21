@@ -1,0 +1,6 @@
+[
+ {"id":"sber","name":"СберБанк Онлайн","category":"Финансы","description":"Банковское приложение. RuApps не распространяет IPA и не предлагает неофициальные сборки.","sourceURL":"https://www.sberbank.ru/","distribution":"Только официальный источник","note":"Уточняйте способы установки непосредственно у банка. Сторонние IPA могут быть небезопасны или не работать."},
+ {"id":"alfa","name":"Альфа-Банк","category":"Финансы","description":"Официальная информация и способы доступа к сервисам банка.","sourceURL":"https://alfabank.ru/","distribution":"Только официальный источник","note":"Не устанавливайте IPA из неизвестных репозиториев."},
+ {"id":"max","name":"MAX","category":"Связь","description":"Официальный сайт приложения и сведения о доступных версиях.","sourceURL":"https://max.ru/","distribution":"Официальный источник","note":"Используйте версию, официально совместимую с iPhone."},
+ {"id":"apple-docs","name":"Apple Device Tools","category":"Инструменты","description":"Документация Apple по подключению и установке приложений.","sourceURL":"https://developer.apple.com/documentation/xcode/interacting-with-devices-using-the-command-line","distribution":"Документация","note":"Установка подчиняется требованиям подписи и совместимости Apple."}
+]
